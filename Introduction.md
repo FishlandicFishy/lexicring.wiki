@@ -7,5 +7,3 @@
 * Cringe impractical JToH difficulties
 
 lexicring would not be possible if [these sources](Credits) never existed.
-
-Unless otherwise specified, **all content created by me (@FishlandicFishy) is available under CC BY-4.0**. Exceptions apply if such content is not created by me.
