@@ -1,1 +1,4 @@
-helo this is a test
+# lexicring wiki
+**[Home](Home)**
+[Introduction](Introduction)
+[Credits](Credits)
