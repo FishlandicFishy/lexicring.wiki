@@ -1,1 +1,1 @@
-**lexicring wiki** | CC BY-4.0 @FishlandicFishy
+**lexicring wiki** | @FishlandicFishy
