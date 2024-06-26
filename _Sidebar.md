@@ -1,4 +1,4 @@
-# lexicring wiki
-**[Home](Home)**
-[Introduction](Introduction)
-[Credits](Credits)
+### lexicring wiki
+* **[Home](Home)**
+* [Introduction](Introduction)
+* [Credits](Credits)
