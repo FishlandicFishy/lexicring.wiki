@@ -1,1 +1,1 @@
-**lexicring wiki** | @FishlandicFishy
+Don't get too close, it's open source. This site is FLOSS (Free/Libre and Open Source Software). | **lexicring wiki** | @FishlandicFishy
